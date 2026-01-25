@@ -60,7 +60,7 @@ A really short version of an overview for the RESTful Web API could be:
 
 ---
 
-Our API is designed for wordle-like finnish word guessing game engine. It manages individual game instances, where players can submit guesses. For each guess, the API tracks whether the individual letters were in the correct position or present in the word. The API stores a specific daily challenge word for all users, while maintaining a full word list for an endless mode. It also tracks the number of attempts and whether the game is won or lost. 
+Our API is a wordle-like finnish word guessing game engine. It manages individual game instances, where users can submit guesses. For each guess, the API tracks whether the individual letters were in the correct position or present in the word. The API stores a specific daily challenge word for all users, while maintaining a full word list for an endless mode. It also tracks the number of attempts and whether the game is won or lost. The API stores your individual stats such as guesses per game and win streak. It can also fetch the global leaderboard and show your position.
 
 ---
 
