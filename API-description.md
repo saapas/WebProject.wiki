@@ -150,7 +150,7 @@ As a client example we use rypmaloney/wordle-unlimited. It is a browser Wordle c
 
 ---
 
-:pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
+We used AI only to proofread the texts.
 
 ---
 
@@ -158,8 +158,8 @@ As a client example we use rypmaloney/wordle-unlimited. It is a browser Wordle c
 # Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:-----------:|:----------------:|
-|||| 
-|||| 
-|||| 
+| Planning, overview & API consumers | Toni | 3h | 
+| Planning, main concepts & relations| Samuel | 3h | 
+| Planning, related work | Eeli | 3h | 
 |||| 
 |||| 
