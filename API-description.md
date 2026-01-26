@@ -112,7 +112,9 @@ Describe at least one client and one service that could use your Web API. You mu
 
 ---
 
+The most common usage for this type of API would be a browser client that acts as a visual interface for the game engine. It could have e.g. colors for letter feedback and a keyboard to type with. It can also call the stats endpoint to get personal stats visualized. A service type of usage would be to develop e.g. a Discord bot that utilizes the game engine API. The could act as a background program on a server to poll the API's global leaderboard endpoint and post it on a chat channel. It can also check player stats by querying a specific user and show their performance.
 
+---
 
 
 
