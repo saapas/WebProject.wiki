@@ -112,7 +112,7 @@ Describe at least one client and one service that could use your Web API. You mu
 
 ---
 
-:pencil2: *Write your text here*
+
 
 
 
@@ -136,11 +136,11 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 
 
-:pencil2: *Related work for our project is the open source project rypmaloney/wordle-api. It is a backend for a Wordle style word guessing game. The README of the repository works as the API documentation and describes the main routes, including word list related requests, guess checking, and sending game data to be stored. Documentation https://github.com/rypmaloney/wordle-api
+Related work for our project is the open source project rypmaloney/wordle-api. It is a backend for a Wordle style word guessing game. The README of the repository works as the API documentation and describes the main routes, including word list related requests, guess checking, and sending game data to be stored. Documentation https://github.com/rypmaloney/wordle-api
 
 The API is mostly a CRUD REST style HTTP API because it exposes resources and simple requests for lists and data. It also has RPC like parts, because some calls are more action based, such as checking a guess or submitting game data, instead of only pure create update delete operations. It is not hypermedia driven because the documentation does not describe hypermedia links in responses.
 
-As a client example we use rypmaloney/wordle-unlimited. It is a browser Wordle clone, and the README says it runs on an Express API called Wordle API and uses a Postgres database. This shows a typical setup where the client focuses on the UI, and the backend handles word and game data logic. Client https://github.com/rypmaloney/wordle-unlimited*
+As a client example we use rypmaloney/wordle-unlimited. It is a browser Wordle clone, and the README says it runs on an Express API called Wordle API and uses a Postgres database. This shows a typical setup where the client focuses on the UI, and the backend handles word and game data logic. Client https://github.com/rypmaloney/wordle-unlimited
 
 ---
 
