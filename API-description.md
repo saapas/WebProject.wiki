@@ -161,5 +161,3 @@ We used AI only to proofread the texts.
 | Planning, overview & API consumers | Toni | 3h | 
 | Planning, main concepts & relations| Samuel | 3h | 
 | Planning, related work | Eeli | 3h | 
-|||| 
-|||| 
