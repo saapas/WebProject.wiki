@@ -136,7 +136,11 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 
 
-:pencil2: *Related work for our projekt is the open source project*
+:pencil2: *Related work for our project is the open source project rypmaloney/wordle-api. It is a backend for a Wordle style word guessing game. It provides similar things we need for our Sanuli style game, for example word list handling, checking if a guessed word is valid, and storing game related data. The API documentation is in the Wordle API repository README. Source https://github.com/rypmaloney/wordle-api
+
+This API is mostly a CRUD REST style HTTP API, because it exposes resources and simple requests for lists and data. It also has some RPC like parts, because some calls are more like actions such as checking a guess or submitting game data, instead of only pure resource create update delete. It is not hypermedia driven, because the documentation does not describe hypermedia links in the responses.
+
+As a client example we use rypmaloney/wordle-unlimited. It is a browser Wordle clone. The README says it runs on an Express API called Wordle API and uses a Postgres database. This shows how a client can use a backend API: the client shows the game UI, and the backend handles the word and game data logic. Source https://github.com/rypmaloney/wordle-unlimited*
 
 ---
 
