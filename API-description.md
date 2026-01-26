@@ -155,7 +155,7 @@ As a client example we use rypmaloney/wordle-unlimited. It is a browser Wordle c
 
 # Resources allocation
 |**Task** | **Student**|**Estimated time**|
-|:------: |:Eeli Tavaststjerna:|:----------------:|
+|:------: |:-----------:|:----------------:|
 |||| 
 |||| 
 |||| 
