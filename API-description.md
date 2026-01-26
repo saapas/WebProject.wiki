@@ -89,7 +89,7 @@ This section is important because it outlines the concepts that you will later i
 
 ---
 
-:pencil2: *Write your text here and draw the diagram*
+The API allows users to start games, submit guesses and fetch the leaderboard. Every user and game is given a unique ID and are managed by the API. User has a game history and statistics that include the streak and average number of guesses per game. A game is a single session that consists of multiple guesses and each guess is evalueted by the number of correct letters and positions of those letters. The API tracks the game state, number of attempts and is the game won or lost. The auxiliary service is used to select the daily word from the list of words and update the leaderboard. Client application submits guesses or requests game or leaderboard. The API then returns feedback and tracks the progress and statistics.
 
 ---
 
