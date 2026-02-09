@@ -97,10 +97,17 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|User|||||| 
 |id|integer|-|user identifier|Primary Key|referenced by Game.user_id, UserStats.user_id|
 |created_at|datetime|NOT NULL|when the user was created|default datetime.utcnow|-|
 
-||||||| 
+|Game|||||| 
+|id|integer|-|game identifier|Primary Key|referenced by Guess.game_id|
+|user_id|integer|FK to user.id|owner user id|Foreign Key|user_id -> user.id|
+|mode|string(5)|NOT NULL, max length 5|game mode (e.g. daily)|-| -|
+|attempts|integer|NOT NULL|attempts used|-|-|
+|won|boolean|NOT NULL|true if game was won|-|-|
+|lost|boolean|NOT NULL|true if game was lost|-|-|
 ||||||| 
 ||||||| 
 
