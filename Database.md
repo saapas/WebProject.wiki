@@ -91,6 +91,15 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 </details>
 
 ---
+User: A player in the system. A user can have many games and one stats row.
+
+Game: One game session for a user. Stores mode, attempts and result (won/lost).
+
+Guess: One guess inside a game. Stores the guessed word and feedback string.
+
+DailyWord: Stores the daily word for a date. (No FK links in current model.)
+
+UserStats: Stores total statistics for one user (played, won, streak, average guesses).
 
 :pencil2: *The table can have the following structure*
 User
