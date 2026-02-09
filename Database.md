@@ -193,7 +193,7 @@ UserStats
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 | Database population + readme | Toni Makkonen | 2h | 
-| Database | Samuel Palovaara | | 
+| Database | Samuel Palovaara | 2h | 
 | Wiki | Eeli Tavaststjerna | 2h | 
 |||| 
 |||| 
