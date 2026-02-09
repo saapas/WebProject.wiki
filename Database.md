@@ -105,14 +105,12 @@ UserStats: Stores total statistics for one user (played, won, streak, average gu
 User
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|integer|-|user identifier|Primary Key|referenced by Game.user_id, UserStats.user_id|
 |created_at|datetime|NOT NULL|when the user was created|default datetime.utcnow|-|
 
 Game 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|integer|-|game identifier|Primary Key|referenced by Guess.game_id|
 |user_id|integer|Foreign Key -> user.id|owner user id|Foreign Key|user_id -> user.id|
 |mode|string(5)|NOT NULL|game mode|-|-|
@@ -123,7 +121,6 @@ Game
 Guess
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|integer|-|guess identifier|Primary Key|-|
 |game_id|integer|Foreign Key -> game.id|parent game id|Foreign Key|game_id -> game.id|
 |guessed_word|string(5)|NOT NULL|guessed word|-|-|
@@ -132,14 +129,12 @@ Guess
 DailyWord
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |date|datetime|-|date used as key for daily word|Primary Key|-|
 |word|string(5)|NOT NULL|daily word for the date|-|-|
 
 UserStats
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |user_id|integer|Foreign Key -> user.id|user id for stats row|Primary Key, Foreign Key|user_id -> user.id|
 |games_played|integer|NOT NULL|total games played|-|-|
 |games_won|integer|NOT NULL|total games won|-|-|
