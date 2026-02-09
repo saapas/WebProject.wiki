@@ -192,8 +192,8 @@ UserStats
 # Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-| Database population + readme | Toni Makkonen | 2h| 
-|||| 
-|||| 
+| Database population + readme | Toni Makkonen | 2h | 
+| Database | Samuel Palovaara | | 
+| Wiki | Eeli Tavaststjerna | 2h | 
 |||| 
 |||| 
