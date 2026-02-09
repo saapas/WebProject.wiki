@@ -30,6 +30,21 @@ In this section you must implement:
 </ol>
 </details>
 
+In this part we made the database for our game.
+
+We did:
+
+Database tables: The tables are made from our ORM models when we run init_db() / db.create_all().
+
+ORM models: We created these models in database/app.py: User, Game, Guess, DailyWord, UserStats.
+
+Access methods: We made helper functions to use the models, for example: create_user, create_game, create_guess, create_daily_word, create_user_stats, get_user, list_user_games.
+
+Populate the database: We filled the database with example data using database/seed_db.py. It creates users, stats, games, guesses, and daily words.
+
+We focused on a small and clean database that works and is easy to understand.
+
+
 ---
 
 <details>
