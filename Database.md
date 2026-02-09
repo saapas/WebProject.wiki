@@ -126,7 +126,6 @@ DailyWord
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |date|datetime|-|date used as key for daily word|Primary Key|-|
 |word|string(5)|NOT NULL, max length 5|daily word for the date|-|-|
-:pencil2: *Do not forget to include a diagram presenting the relations*
 
 UserStats
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
@@ -137,6 +136,9 @@ UserStats
 |games_won|integer|NOT NULL|total games won|-|-|
 |win_streak|integer|NOT NULL|current win streak|-|-|
 |avg_guesses|float|NOT NULL|average guesses used|-|-|
+
+:pencil2: *Do not forget to include a diagram presenting the relations*
+
 ---
 
 ## Database implementation
