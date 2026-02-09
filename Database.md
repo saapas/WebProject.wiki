@@ -140,7 +140,6 @@ UserStats
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
 <img width="408" height="420" alt="Database" src="https://github.com/user-attachments/assets/8d04333c-9a86-4e71-8929-a86673460cfd" />
-_LINKKI" />
 
 ---
 
