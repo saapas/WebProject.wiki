@@ -111,11 +111,32 @@ Game
 |won|boolean|NOT NULL|true if game was won|-|-|
 |lost|boolean|NOT NULL|true if game was lost|-|-|
 
-||||||| 
-||||||| 
+Guess
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|id|integer|-|guess identifier|Primary Key|-|
+|game_id|integer|FK to game.id|parent game id|Foreign Key|game_id -> game.id|
+|guessed_word|string(5)|NOT NULL, max length 5|guessed word|-|-|
+|feedback|string(100)|NOT NULL, max length 100|feedback string (e.g. BGBGB)|-|-|
 
+DailyWord
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|date|datetime|-|date used as key for daily word|Primary Key|-|
+|word|string(5)|NOT NULL, max length 5|daily word for the date|-|-|
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
+UserStats
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|user_id|integer|FK to user.id|user id for stats row|Primary Key, Foreign Key|user_id -> user.id|
+|games_played|integer|NOT NULL|total games played|-|-|
+|games_won|integer|NOT NULL|total games won|-|-|
+|win_streak|integer|NOT NULL|current win streak|-|-|
+|avg_guesses|float|NOT NULL|average guesses used|-|-|
 ---
 
 ## Database implementation
