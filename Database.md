@@ -192,7 +192,7 @@ UserStats
 # Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+| Database population + readme | Toni Makkonen | 2h| 
 |||| 
 |||| 
 |||| 
