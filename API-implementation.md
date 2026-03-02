@@ -160,11 +160,15 @@ Explain briefly how your API meets REST principles. Focus specially in presentin
 
 ---
 
-:pencil2: **Addressability** 
+:pencil2: **Addressability**
+ 
 Resources are identified with clear URIs. Examples: /api/users, /api/users/{user_id}, /api/games, /api/games/{game_id}, /api/dailywords, /api/dailywords/{date}, /api/games/{game_id}/guesses. Each URI points to a specific resource or resource collection. 
-**Uniform interface** Methods are used in the normal way: GET reads, POST creates, PUT updates, DELETE removes. We return standard status codes (200, 201, 204, 400, 404, 415). Bodies are JSON and we validate input with JSON Schema. 
-**Statelessness **No session is stored on the server. Each request contains the needed data and is handled independently. 
-**Connectedness** Resources are linked by structure. A game links to its guesses via the nested guesses route. After POST, we return a Location header to the created resource.
+**Uniform interface** 
+Methods are used in the normal way: GET reads, POST creates, PUT updates, DELETE removes. We return standard status codes (200, 201, 204, 400, 404, 415). Bodies are JSON and we validate input with JSON Schema. 
+**Statelessness **
+No session is stored on the server. Each request contains the needed data and is handled independently. 
+**Connectedness** 
+Resources are linked by structure. A game links to its guesses via the nested guesses route. After POST, we return a Location header to the created resource.
 
 ---
 
