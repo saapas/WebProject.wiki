@@ -174,7 +174,7 @@ Resources are identified with clear URIs. Examples:
 
 Each URI points to a specific resource or resource collection. 
 
-**Uniform interface** 
+**Uniform interface**: 
 Methods are used in the normal way: _GET_ reads, _POST_ creates, _PUT_ updates, _DELETE_ removes. We return standard status codes (200, 201, 204, 400, 404, 415). Bodies are JSON and we validate input with JSON Schema. 
 
 **Statelessness**:
