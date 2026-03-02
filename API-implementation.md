@@ -161,6 +161,7 @@ Explain briefly how your API meets REST principles. Focus specially in presentin
 ---
 
 :pencil2: 
+
 **Addressability**: 
 Resources are identified with clear URIs. Examples: 
 
