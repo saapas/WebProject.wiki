@@ -70,6 +70,15 @@ Game
 | won | boolean | NOT NULL, default False | True if the game was won | Managed by server logic | - |
 | target_word | string(5) | nullable | Target word for the game (server-side) | Set when game is created | - |
 
+Guess
+
+|  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
+|:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
+| id | integer | Primary Key | Unique guess identifier | Auto-increment | - |
+| game_id | integer | Foreign Key -> `game.id` | Game id this guess belongs to | - | FK to `Game` (`Guess.game_id -> Game.id`) |
+| guessed_word | string(5) | NOT NULL | The 5-letter word guessed by the player | Client-provided, validated | - |
+| feedback | string(100) | NOT NULL | Feedback for the guess (e.g. letter correctness) | Server-generated (`process_guess`) | - |
+
 ---
 
 ## Basic implementation
