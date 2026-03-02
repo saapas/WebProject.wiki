@@ -253,9 +253,9 @@ Explain your authentication scheme here. Describe the authentication requirement
 # Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|dailyword&user resources test for these resources|Eeli|10h| 
-|guess&game resources test for these resources|Samuel|15h| 
-|databasetest,READme,instalable project|Toni|15h| 
+|DailyWord & User resources and corresponding tests|Eeli|10h| 
+|Guess & Game resources and corresponding tests|Samuel|15h| 
+|Database tests, README, project deployment|Toni|15h| 
 |||| 
 
 
