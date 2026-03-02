@@ -59,6 +59,12 @@ A list of all resourcess. Each resource should include its URL, a short descript
 |Resource Name 1       |              |                      |                      |             |
 |Resource Name 2       |              |                      |                      |             |
 
+### User
+
+| **Name** | **Type** | **Restrictions** | **Description** | **Characteristics** | **Relations** |
+| id | integer | Primary Key | Unique user identifier | Auto-increment | Referenced by `Game.user_id` |
+| created_at | datetime | NOT NULL, default `utcnow` | When the user was created | Server-generated | - |
+
 ---
 
 ## Basic implementation
