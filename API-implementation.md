@@ -53,11 +53,12 @@ A list of all resourcess. Each resource should include its URL, a short descript
 ---
 
 :pencil2: *List your resources here. You can use the table below for listing resources. You can also list unimplemented resources if you think they are worth mentioning*
+### User
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|Resource Name 1       |              |                      |                      |             |
-|Resource Name 2       |              |                      |                      |             |
+| id | integer | Primary Key | Unique user identifier | Auto-increment | Referenced by `Game.user_id` |
+| created_at | datetime | NOT NULL, default `utcnow` | When the user was created | Server-generated | - |
 
 ### User
 
