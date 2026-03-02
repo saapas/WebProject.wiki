@@ -79,6 +79,13 @@ Guess
 | guessed_word | string(5) | NOT NULL | The 5-letter word guessed by the player | Client-provided, validated | - |
 | feedback | string(100) | NOT NULL | Feedback for the guess (e.g. letter correctness) | Server-generated (`process_guess`) | - |
 
+Dailyworld
+
+|  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
+|:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
+| date | datetime | Primary Key | Date for the daily word | Stored at midnight (YYYY-MM-DD 00:00:00) | - |
+| word | string(5) | NOT NULL | The daily 5-letter word | Client-provided/admin-provided, validated | - |
+
 ---
 
 ## Basic implementation
