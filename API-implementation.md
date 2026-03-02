@@ -206,7 +206,22 @@ Write a short description of your JSON schemas, including key decision making fo
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2: Our API uses following schemas:
+
+User:
+The user schema requires username as a string.
+
+Game:
+The game schema requires user_id as an integer, and a mode as a string. These are needed for a valid game session.
+
+Guess:
+The guess schema requires the guessed word as a string.
+
+DailyWord:
+The dailyword schema requires date and word. The date must match the format YYYY-MM-DD and the word must be 5 characters long.
+
+Validation layering:
+JSON schema ensures correct structure and datatypes while application logic handles rules and database constraints enforce NOT NULL, foreign keys and some lenght limits.
 
 ---
 
