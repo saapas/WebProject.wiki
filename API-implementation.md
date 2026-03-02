@@ -139,8 +139,7 @@ In this section it is your responsibility that your API handles requests correct
 </details>
 
 ---
-:pencil2: *Most important part of this section is completing the implementation. Write down here a short reflection on which are the main errors you have solved thanks to the functional tests.*
-The main fixes were incorrect request handling, validation failures for required fields and invalid values, and incorrect HTTP status codes in some error paths. Tests also revealed game logic edge cases (no daily word available, too many attempts, guessing after the game was already won, and guess length/type checks), and we improved SQLite test setup/teardown so tests start from a clean state. Overall, the tests improved reliability by verifying real endpoint behaviour and common failure cases.
+:pencil2: *Most important part of this section is completing the implementation. Write down here a short reflection on which are the main errors you have solved thanks to the functional tests.* The main fixes were incorrect request handling, validation failures for required fields and invalid values, and incorrect HTTP status codes in some error paths. Tests also revealed game logic edge cases (no daily word available, too many attempts, guessing after the game was already won, and guess length/type checks), and we improved SQLite test setup/teardown so tests start from a clean state. Overall, the tests improved reliability by verifying real endpoint behaviour and common failure cases.
 
 ---
 
