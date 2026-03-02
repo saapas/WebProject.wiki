@@ -256,7 +256,7 @@ Explain your authentication scheme here. Describe the authentication requirement
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |DailyWord & User resources and corresponding tests|Eeli|10h| 
-|Guess & Game resources and corresponding tests|Samuel|15h| 
+|Guess & Game resources and corresponding tests, game logic|Samuel|15h| 
 |Database tests, README, project deployment|Toni|15h| 
 |||| 
 
