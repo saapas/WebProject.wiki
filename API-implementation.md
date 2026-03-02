@@ -158,7 +158,9 @@ Explain briefly how your API meets REST principles. Focus specially in presentin
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2: *Our API follows REST in a simple way. Resources have clear URIs like /api/users, /api/games, /api/dailywords, and single items like /api/users/{id} or /api/games/{id}. Related data is grouped logically, for example guesses under /api/games/{game_id}/guesses.
+
+We use HTTP methods consistently: GET reads data, POST creates, PUT updates, and DELETE removes. Responses use normal status codes (200, 201, 204, 400, 404, 415). The API is stateless, so every request includes the needed data and the server does not store session state. When a resource is created with POST, we return a Location header to the new resource so the client can follow it.*
 
 ---
 
