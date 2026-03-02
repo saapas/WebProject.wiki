@@ -60,11 +60,15 @@ A list of all resourcess. Each resource should include its URL, a short descript
 | id | integer | Primary Key | Unique user identifier | Auto-increment | Referenced by `Game.user_id` |
 | created_at | datetime | NOT NULL, default `utcnow` | When the user was created | Server-generated | - |
 
-### User
-
-| **Name** | **Type** | **Restrictions** | **Description** | **Characteristics** | **Relations** |
-| id | integer | Primary Key | Unique user identifier | Auto-increment | Referenced by `Game.user_id` |
-| created_at | datetime | NOT NULL, default `utcnow` | When the user was created | Server-generated | - |
+Game 
+|  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
+|:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
+| id | integer | Primary Key | Unique game identifier | Auto-increment | Referenced by `Guess.game_id` |
+| user_id | integer | Foreign Key -> `user.id` | Owner user id | - | FK to `User` (`Game.user_id -> User.id`) |
+| mode | string(3) | NOT NULL | Game mode | Values: `"day"` or `"inf"` (validated in API schema) | - |
+| attempts | integer | NOT NULL, default 0 | Number of attempts used | Managed by server logic | - |
+| won | boolean | NOT NULL, default False | True if the game was won | Managed by server logic | - |
+| target_word | string(5) | nullable | Target word for the game (server-side) | Set when game is created | - |
 
 ---
 
