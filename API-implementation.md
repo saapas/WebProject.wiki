@@ -53,40 +53,20 @@ A list of all resourcess. Each resource should include its URL, a short descript
 ---
 
 :pencil2: *List your resources here. You can use the table below for listing resources. You can also list unimplemented resources if you think they are worth mentioning*
-### User
+### Resources
 
-|  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
-|:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-| id | integer | Primary Key | Unique user identifier | Auto-increment | Referenced by `Game.user_id` |
-| created_at | datetime | NOT NULL, default `utcnow` | When the user was created | Server-generated | - |
+Resource name | Resource url | Resource description | Supported Methods | Implemented
+-- | -- | -- | -- | --
+GameCollection | /games | Collection of all games | GET, POST | yes
+GameItem | /games/int:game_id | Single game identified by ID | GET, PUT, DELETE | yes
+GuessCollection | /games/int:game_id/guesses | Collection of guesses for a specific game | GET, POST | yes
+UserCollection | /users | Collection of all users | GET, POST | yes
+UserItem | /users/int:user_id | Single user identified by ID | GET, PUT, DELETE | yes
+DailyWordCollection | /dailywords | Collection of all daily words | GET, POST | yes
+DailyWordItem | /dailywords/string:date | Single daily word identified by date (YYYY-MM-DD) | GET, PUT, DELETE | yes
 
-Game 
-|  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
-|:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-| id | integer | Primary Key | Unique game identifier | Auto-increment | Referenced by `Guess.game_id` |
-| user_id | integer | Foreign Key -> `user.id` | Owner user id | - | FK to `User` (`Game.user_id -> User.id`) |
-| mode | string(3) | NOT NULL | Game mode | Values: `"day"` or `"inf"` (validated in API schema) | - |
-| attempts | integer | NOT NULL, default 0 | Number of attempts used | Managed by server logic | - |
-| won | boolean | NOT NULL, default False | True if the game was won | Managed by server logic | - |
-| target_word | string(5) | nullable | Target word for the game (server-side) | Set when game is created | - |
 
-Guess
 
-|  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
-|:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-| id | integer | Primary Key | Unique guess identifier | Auto-increment | - |
-| game_id | integer | Foreign Key -> `game.id` | Game id this guess belongs to | - | FK to `Game` (`Guess.game_id -> Game.id`) |
-| guessed_word | string(5) | NOT NULL | The 5-letter word guessed by the player | Client-provided, validated | - |
-| feedback | string(100) | NOT NULL | Feedback for the guess (e.g. letter correctness) | Server-generated (`process_guess`) | - |
-
-Dailyworld
-
-|  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
-|:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-| date | datetime | Primary Key | Date for the daily word | Stored at midnight (YYYY-MM-DD 00:00:00) | - |
-| word | string(5) | NOT NULL | The daily 5-letter word | Client-provided/admin-provided, validated | - |
-
----
 
 ## Basic implementation
 <details>
