@@ -265,9 +265,7 @@ Explain your authentication scheme here. Describe the authentication requirement
 
 ---
 
-:pencil: If you have use AI during this deliverable, explain what tool/s you have used and how.
-
-We used AI for linting and for writing docstrings. 
+:pencil:We used AI for linting and for writing docstrings. 
 
 ---
 
