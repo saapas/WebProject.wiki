@@ -164,11 +164,11 @@ Explain briefly how your API meets REST principles. Focus specially in presentin
 **Addressability**: 
 Resources are identified with clear URIs. Examples: 
 
-/api/users, /api/users/{user_id}, /api/games, 
+/api/users, /api/users/{user_id}, 
 
-/api/games/{game_id}, /api/dailywords, 
+api/games, /api/games/{game_id}, 
 
-/api/dailywords/{date}, 
+/api/dailywords, /api/dailywords/{date}, 
 
 /api/games/{game_id}/guesses. 
 
