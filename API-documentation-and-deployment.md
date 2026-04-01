@@ -95,7 +95,7 @@ You must provide an architecture diagram of the system ready for production depl
 
 ---
 
-:pencil2: *Add your diagram here*
+<img width="962" height="780" alt="APIarchitecture" src="https://github.com/user-attachments/assets/00ca2008-9244-4063-9a62-bee4c40d327f" />
 
 ---
 
