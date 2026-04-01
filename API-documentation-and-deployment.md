@@ -126,6 +126,7 @@ List all components you are using and a description of the role and functionalit
 **Gunicorn** - WSGI app server that serves the Flask app. Needed to run flask, since flasks built in development server is not suitable for production. Gunicorn runs 3 workers to handle concurrent requests. Alternative could be uWSGI.
 
 **Flask** - the web framework used to build the API. Needed for request handling, routing and response formatting. Alternatively could use FastAPI.
+
 ---
 
 ## Deployment
