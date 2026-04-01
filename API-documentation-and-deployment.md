@@ -115,8 +115,17 @@ List all components you are using and a description of the role and functionalit
 
 ---
 
-:pencil2: *Add your text here*
+**ngrok** - Tunneling service that exposes the machine to the internet via a public URL. It is required to get the API to internet. Ngrok is used because the system runs on a personal laptop that doesn't have a static public IP. Alternatively, port forwarding with a static ip is possible, but it exposes the port from router to the internet. Also a cloud VM setup is possible (AWS etc.).
 
+**NGINX** - Web server running on the host machine. Needed for reverse proxy that forwards incoming HTTP requests to Gunicorn. Chosen because the examples used it and it was familiar. Alternative could be Apache.
+
+**Docker** - Containerizes the application to packages and handles dependencies in an isolatad environment. Needed to run the app in its own container, isolating it from the host machine. Alternatively could just deploy from the python virtual environment directly.
+
+**Supervisor** - Control system running inside the Docker container. Needed for monitoring and controlling Gunicorn. Alternative could be systemd.
+
+**Gunicorn** - WSGI app server that serves the Flask app. Needed to run flask, since flasks built in development server is not suitable for production. Alternative could be uWSGI.
+
+**Flask** - the web framework used to build the API. Needed for request handling, routing and response formatting. Alternatively could use FastAPI.
 ---
 
 ## Deployment
