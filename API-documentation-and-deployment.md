@@ -178,6 +178,6 @@ You must deploy the Wep API in environment similar to the one proposed in Exerci
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Deployment|Samuel|6h| 
-|||| 
+|Swagger UI|Toni|5h| 
 |||| 
 |||| 
