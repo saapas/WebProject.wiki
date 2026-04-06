@@ -179,5 +179,5 @@ You must deploy the Wep API in environment similar to the one proposed in Exerci
 |:------: |:----------:|:----------------:|
 |Deployment|Samuel|6h| 
 |Swagger UI / api docs|Toni|5h| 
-|||| 
+|Documentation / README|Eeli|~2h| 
 |||| 
