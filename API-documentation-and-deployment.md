@@ -70,6 +70,9 @@ For all resources you must cover:
 
 :pencil2: <em>Put the link to your API documentation here</em>
 
+OpenAPI documentation:
+https://github.com/saapas/WebProject/blob/main/wordlegame/openapi.yaml
+
 
 ---
 
