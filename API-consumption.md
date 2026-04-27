@@ -81,6 +81,8 @@ Provide a use case diagram of your application. For each case, specify which is 
 
 
 :pencil2: *Draw your diagram here including a discussion of use cases*
+![Use case diagram](https://github.com/user-attachments/assets/7a59f089-2dd7-44da-89ad-1bb73742cca7)
+
 
 ---
 
