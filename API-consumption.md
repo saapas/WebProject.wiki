@@ -138,7 +138,7 @@ Draw the screen workflow of your client (show the possible screens that you can 
 
 :pencil2: *Add your diagrams here*
 
-<img width="1689" height="500" alt="screenworkflow" src="https://github.com/user-attachments/assets/82ec9c38-9836-47c9-aef2-e2708da63b6d" />
+<img width="1689" height="650" alt="screenworkflow" src="https://github.com/user-attachments/assets/82ec9c38-9836-47c9-aef2-e2708da63b6d" />
 
 ## Client implementation
 
