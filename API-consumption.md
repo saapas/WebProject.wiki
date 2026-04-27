@@ -178,7 +178,9 @@ You must provide a description of the service. You must clarify which are the go
 
 ---
 
-:pencil2: *Write your description here*
+Wordle Stats Service:
+
+It is an autonomous auxiliary service that periodically collects completed game data from the wordle API and computes statistics and leaderboard rankings. We made it a seperate service, because running these queries directly on the wordle API would compete with active gameplay requests. With it we can seperate the work to offload the wordle API to keep it fast and focused on gameplay. It works by polling the GET /api/games endpoint with a scheduler every 10 seconds. Then it processes completed games and stores aggregated data in its own database. It avoids duplicates by storing the already counted game-ids in another database. It exposes two new endpoints: GET /stats/leaderboard, for top 20 ranked players and GET /stats/<user-id>, for specific player stats.
 
 ---
 
@@ -248,7 +250,7 @@ Provide a diagram that shows how the service communicates with other parts in th
 # Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|Auxiliary service and deployment|Samuel Palovaara|10h| 
 |||| 
 |||| 
 |||| 
