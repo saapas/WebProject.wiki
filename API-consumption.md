@@ -155,9 +155,7 @@ Draw the screen workflow of your client (show the possible screens that you can 
 </details>
 
 ---
-
-:pencil2: *Implement your client and include a few screenshots of the final version of the client to show that meets the requirements*
-
+<img width="251" height="166" alt="image" src="https://github.com/user-attachments/assets/9e517d43-1a0d-4f17-99f6-a6f98941d5b0" />
 ---
 
 
