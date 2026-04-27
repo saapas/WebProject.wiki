@@ -265,6 +265,6 @@ AI was used to write docstrings and check code validity
 |:------: |:----------:|:----------------:|
 |Auxiliary service and deployment|Samuel Palovaara|10h| 
 |Discord bot client implementation|Toni Makkonen|6h| 
-|||| 
+|Documentation, README|Eeli Tavaststjerna|4h| 
 |||| 
 |||| 
