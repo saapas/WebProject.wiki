@@ -264,7 +264,7 @@ Provide a diagram that shows how the service communicates with other parts in th
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Auxiliary service and deployment|Samuel Palovaara|10h| 
-|||| 
+|Discord bot client implementation|Toni Makkonen|6h| 
 |||| 
 |||| 
 |||| 
