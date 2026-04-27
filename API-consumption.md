@@ -59,7 +59,18 @@ You must provide a description of the application. You must clarify which are th
 </details>
 
 ---
-:pencil2: *Write here your application description*
+
+The client is a discord bot that provides a chat based interface for our Wordle API. We built it to have our own little minigame with custom words inside of our Discord servers. Players can register, start games, submit guesses and compare results without leaving Discord. It has some additional client-side logic like tracking active games, limits only 1 daily game per day, formats guess feedback to emojis and name resolution for leaderboard and stats.
+
+|Resource |Methods |Purpose |
+|:-------:|:-------: |:-------: |
+|/api/users|POST, GET|Registering a new user and looking up user IDs|
+|/api/games|POST, GET|Create new games, fetch games and enforce e.g. active game rules|
+|/api/games/{id}|GET|Check out the state of the active game|
+|/api/games/{id}/guesses|POST, GET|Submit guesses to a game and retrieve guess history|
+|/stats/leaderboard|GET|Show the leaderboard with points|
+|/stats/{user_id}|GET|Show pew-user stats|
+
 
 ---
 
