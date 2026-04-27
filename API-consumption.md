@@ -256,7 +256,7 @@ Provide a diagram that shows how the service communicates with other parts in th
 
 ---
 
-:pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
+AI was used to write docstrings and check code validity
 
 ---
 
