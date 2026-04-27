@@ -200,7 +200,9 @@ Provide a diagram that shows how the service communicates with other parts in th
 
 
 <img width="847" height="631" alt="kuva" src="https://github.com/user-attachments/assets/e6624b33-6297-4dd5-8a95-b78a055de4b0" />
+
 <img width="253" height="186" alt="image" src="https://github.com/user-attachments/assets/d2162c1e-0af7-49d4-9e1c-d53ac781ddae" />
+
 <img width="234" height="138" alt="image" src="https://github.com/user-attachments/assets/bf00185b-1b80-4d78-8093-c24c2f24578c" />
 
 ## Auxiliary service implementation
