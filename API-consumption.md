@@ -156,6 +156,8 @@ Draw the screen workflow of your client (show the possible screens that you can 
 
 ---
 <img width="251" height="166" alt="image" src="https://github.com/user-attachments/assets/9e517d43-1a0d-4f17-99f6-a6f98941d5b0" />
+<img width="847" height="631" alt="kuva" src="https://github.com/user-attachments/assets/e6624b33-6297-4dd5-8a95-b78a055de4b0" />
+<img width="234" height="138" alt="Screenshot 2026-04-27 223253" src="https://github.com/user-attachments/assets/b19f42da-8fd8-4910-b731-7bfccb215d3a" />
 ---
 
 
@@ -197,14 +199,6 @@ Provide a diagram that shows how the service communicates with other parts in th
 </bloquote>
 
 </details>
-
----
-
-<img width="847" height="631" alt="kuva" src="https://github.com/user-attachments/assets/e6624b33-6297-4dd5-8a95-b78a055de4b0" />
-
-<img width="234" height="138" alt="Screenshot 2026-04-27 223253" src="https://github.com/user-attachments/assets/b19f42da-8fd8-4910-b731-7bfccb215d3a" />
-
----
 
 ## Auxiliary service implementation
 
