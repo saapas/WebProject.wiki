@@ -103,7 +103,7 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-The most difficult part for me was surely the depoloyment of the service. I should have used the proided VMs from university instead of my personal linux laptop. But on the other hand it made me learn a lot about deployment and things that need to be taken in to consideration in it. Then after i got the main api depolyed, adding the auxiliary service to the system and deploying that as well was another big challenge. Easiest bits were making the tests and writing the API itself. It was clear how to impolement them from the examples and they followed the same formula each time when making them with REST.
+The most difficult part for me was surely the depoloyment of the service. I should have used the proided VMs from university instead of my personal linux laptop. But on the other hand it made me learn a lot about deployment and things that need to be taken in to consideration in it. Then after i got the main api depolyed, adding the auxiliary service to the system and deploying that as well was another big challenge. Easiest bits were making the tests and writing the API itself. It was clear how to implement them from the examples and they followed the same formula each time when making them with REST.
 
 ---
 
