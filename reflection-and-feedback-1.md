@@ -63,7 +63,7 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 ---
 
-I would start by adding a better way to add dailywords. Now you have to manually post them for each day so there could be a better system for it. For example a randomly picked word from a large list. Also there is no API key so if it were to be actually deolyed it would be nice to have. At the moment everyone can delete, add or modify anything if they send requests so it isn't optimal for a game with ranking systems and such. The client could have some better way to play each game so you wouldn't have to type /guess everytime you want to make a guess. This can be difficult due to the fact that if you want to just chat in the channel in the middle of the game.
+I would start by adding a better way to add dailywords. Now you have to manually post them for each day so there could be a better system for it. For example a randomly picked word from a large list. Also there is no API key so if it were to be actually deployed it would be nice to have. At the moment everyone can delete, add or modify anything if they send requests so it isn't optimal for a game with ranking systems and such. The client could have some better way to play each game so you wouldn't have to type /guess everytime you want to make a guess. This can be difficult due to the fact that if you want to just chat in the channel in the middle of the game.
 
 ---
 
