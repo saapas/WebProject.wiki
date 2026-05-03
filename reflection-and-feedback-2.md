@@ -47,7 +47,7 @@ You can get a maximum of 5 points after completing the Analysis and Reflection s
 
 
 
-:pencil2: *Write the name of the student that wrote this section*
+Toni Makkonen
 
 ---
 ## Future Work
@@ -66,8 +66,7 @@ Explain how you would improve your RESTful API and your client application. Try 
 ---
 
 
-
-:pencil2: *Write here your text*
+There should be some restriction on the deployed API usage, since right now everyone can DELETE and POST anything on to the NGROK server. Some sort of key or admin privileges should be implemented on the main API, so only the owners can use these commands, but we didn't focus mainly on that. I would also probably improve the discord bot to a more intuitive client, with e.g. using buttons and being able to navigate through clicking and not only commands. Also a bit more could probably be done on the visual side event though the options are limited due to the nature of the client.
 
 ---
 
@@ -86,8 +85,7 @@ Discuss in this section the things that you would have done differently if you s
 
 ---
 
-
-:pencil2: *Write here your text*
+Now knowing what we know, I would definitely prepare a more planned structure for the project as a whole. I would separate the API, stat service and client more cleanly from the start, and in general define the API more carefully to avoid unnecessary hassle of e.g. moving/renaming folders. I would also design some security features to make the process more secure. I think also some game logic such as lowercasing letters should be a default on the API, even though right now it is enforced by the discord bot client.
 
 ---
 
@@ -108,7 +106,7 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-:pencil2: *Write here your text*
+I did not have any specific task that was tremendously more difficult or easier than the other, but when implementing the bot I had to take into consideration many aspects of the project that had been previously dismissed. I had to add game logic, handle many different edge cases, and the bot also had to remember which discord account belonged to which API user, track the active game states etc. If this local/server-side dataflow comes out of sync, the bot could show wrong info or be unusable. The easier parts of the project were towards the beginning, like implementing the basic database models and the general tests for them, and these did not have to be modified at all later.
 
 ---
 
@@ -128,7 +126,7 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+The pacing of the project was nice since it was a two period course, and it defnitely gave a solid base for a full-stack web project. It was nice that there were regular meetings during the course, and mid-term deadlines. This definitely helped a lot and I feel like if only lectures/course material was provided, it would have been more difficult to adapt it to different projects since there were a lot of them.
 
 ---
 
