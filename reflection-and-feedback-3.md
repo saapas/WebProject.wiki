@@ -47,7 +47,7 @@ You can get a maximum of 5 points after completing the Analysis and Reflection s
 
 
 
-:pencil2: *Write the name of the student that wrote this section*
+Eeli Tavaststjerna
 
 ---
 ## Future Work
@@ -67,7 +67,7 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 
-:pencil2: *Write here your text*
+I would improve the Discord bot by making it easier and clearer to use. Even though Discord shows the slash commands to the user, the bot could possibly have buttons or menus. This would help the user understand what to do next. The leaderboard and statistics could also be improved to show more information, for example win percentage and average guesses.
 
 ---
 
@@ -87,7 +87,7 @@ Discuss in this section the things that you would have done differently if you s
 ---
 
 
-:pencil2: *Write here your text*
+I learned that the project structure should be planned carefully before starting. This helps to keep the roles of the API, auxiliary service, and client clear.
 
 ---
 
@@ -108,7 +108,8 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-:pencil2: *Write here your text*
+The project was interesting and educational. During the project, I understood better how different parts of an application work together. The most difficult part for me was understanding the whole system and connecting the different parts into a working application.
+
 
 ---
 
@@ -128,7 +129,7 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+The course was practical, which was nice. The exercises helped with the project, because the same things were used later in the project work. The course deadlines were well organized, and this made it easier to progress.
 
 ---
 
